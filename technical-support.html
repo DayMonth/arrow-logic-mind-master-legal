@@ -54,7 +54,7 @@
 <body>
 <main>
 <h1>Technical Support — Arrow Logic: Mind Master</h1>
-<p><strong>Last updated:</strong> November 15, 2026</p>
+<p><strong>Last updated:</strong> November 19, 2026</p>
 <p>Thanks for playing <em>Arrow Logic: Mind Master</em>. This page covers common questions, known limitations, and how to reach a human when something is not working.</p>
 <hr>
 <h2>Contact</h2>
@@ -62,7 +62,7 @@
 <tr><th>Support email</th><td><strong>PatricioSergio476@gmail.com</strong></td></tr>
 <tr><th>Typical reply time</th><td>Within 3 business days</td></tr>
 <tr><th>App</th><td>Arrow Logic: Mind Master</td></tr>
-<tr><th>Version</th><td>1.0.0 (build 1)</td></tr>
+<tr><th>Version</th><td>1.1.0 (build 2)</td></tr>
 <tr><th>Platforms</th><td>iOS · Android 7.0 (API 24) or later</td></tr>
 <tr><th>Bundle ID / package</th><td><code>com.lightgame.arrowlogicmind</code></td></tr>
 </table>
@@ -87,13 +87,15 @@
 <h3>I reinstalled and lost everything. Can you restore it?</h3>
 <p>No. Nothing about your play data leaves the device, so there is no copy on our side to restore. If you are reinstalling to fix a crash, please contact us <strong>before</strong> deleting the app so we can try other steps first.</p>
 <h3>Do I need an internet connection?</h3>
-<p>No. The game is fully playable offline. No account, sign-in, or download is required at any point.</p>
+<p>Core gameplay works offline: no account, sign-in, or download is required to play. An internet connection is needed to load ads, and for install attribution and analytics. When you are offline, ads and ad-based rewards (such as rewarded hints or revives) are unavailable.</p>
 <h3>Does the game show ads or ask me to pay?</h3>
-<p>No. Version 1.0 is free to play, with <strong>no advertising, no in-app purchases, and no paid unlocks</strong>.</p>
+<p>The game is free to play and supported by advertising. It shows app-open, interstitial, and optional rewarded video ads served through AppLovin MAX and its ad partners. There are <strong>no in-app purchases, no subscriptions, and no paid unlocks</strong>. Every ad has a close button; if no ad is available, the game shows a neutral message instead of granting the optional reward.</p>
+<h3>How do I limit personalized ads or tracking?</h3>
+<p>On first launch, after accepting the terms, iOS shows an App Tracking Transparency prompt. If you tap <strong>Ask App Not to Track</strong>, your advertising identifier is not used for tracking and ads are non-personalized. You can change the choice at any time in iOS <em>Settings → Privacy &amp; Security → Tracking</em>. See the <a href="privacy-policy.html">Privacy Policy</a> for the full list of advertising, attribution, and analytics partners.</p>
 <h3>I ran out of hearts. How do they refill?</h3>
 <p>Hearts refill over time automatically. If you close the game, refilling continues based on your device's clock, and the remaining time is shown on the level screen. Hearts are never sold; if the timer looks wrong, make sure your device date and time are set automatically.</p>
 <h3>A hint is not showing me anything.</h3>
-<p>Hints are free. Tap the hint button once the board is idle — if an arrow is still moving or an animation is playing, the tap can be ignored. If the hint button stays unresponsive across several levels, please send us a bug report (template below).</p>
+<p>Tap the hint button once the board is idle — if an arrow is still moving or an animation is playing, the tap can be ignored. Hints are free in early levels; from level 20 onward, or after the free daily-challenge hints are used, the hint button may offer an optional rewarded video. If the button stays unresponsive across several levels, please send us a bug report (template below).</p>
 <h3>My daily streak reset.</h3>
 <p>The daily challenge calendar and streak are computed from your device's local date. Missing a day resets the chain, and manually changing the device date, time zone, or clock can also shift the result. We do not keep a server-side record of streaks, so a reset cannot be undone.</p>
 <h3>Sound or vibration is not working.</h3>
@@ -123,7 +125,7 @@
 <li>Online: <a href="privacy-policy.html">privacy-policy.html</a> and <a href="terms-of-service.html">terms-of-service.html</a> on this site.</li>
 </ul>
 <h3>How do I get a refund?</h3>
-<p>Version 1.0 contains no purchases, so there is normally nothing to refund. Any payment handled by a store is handled entirely by Apple or Google, and we cannot issue refunds directly:</p>
+<p>The game contains no purchases, so there is normally nothing to refund. Any payment handled by a store is handled entirely by Apple or Google, and we cannot issue refunds directly:</p>
 <ul>
 <li><strong>iOS</strong> — reportaproblem.apple.com</li>
 <li><strong>Android</strong> — Google Play → Order history → Request a refund</li>
@@ -131,11 +133,11 @@
 <h3>How do I leave a rating or review?</h3>
 <p><strong>Settings → Rate Us</strong> opens the rating prompt, and the store page for the app. Reviews help a lot, and they are also a fine place to report a problem — though email gets a faster reply.</p>
 <h3>Does the game ask for permissions?</h3>
-<p>No sensitive permissions are requested — not camera, microphone, photos, contacts, or location. The app does not track you across apps or websites.</p>
+<p>The game does not request access to your camera, microphone, photos, contacts, or location. On iOS it may ask for two permissions: <strong>App Tracking Transparency</strong>, which controls whether your advertising identifier may be used for personalized ads, and <strong>Local Network</strong>, which the advertising SDK uses to measure ad delivery. Both are optional: the game remains playable if you decline, and you can change the tracking choice later in iOS Settings.</p>
 <hr>
 <h2>Reporting a bug</h2>
 <p>Email <strong>PatricioSergio476@gmail.com</strong> with as much of this as you can:</p>
-<pre>App version      : 1.0.0 (build 1)
+<pre>App version      : 1.1.0 (build 2)
 Device           : e.g. iPhone 14 Pro / Pixel 8
 OS version       : e.g. iOS 18.6 / Android 15
 Level            : the level number, or "Daily Challenge"
